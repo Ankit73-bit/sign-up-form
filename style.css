@@ -53,6 +53,7 @@ body {
   transform: translateX(-50%);
   color: white;
   white-space: nowrap;
+  font-size: 13px;
 }
 
 .credit a {
