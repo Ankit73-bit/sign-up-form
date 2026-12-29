@@ -22,8 +22,9 @@ body {
 }
 
 #img {
-  width: 40%;
+  width: 35%;
   position: relative;
+  flex-shrink: 0;
 }
 
 .mountain-img {
@@ -58,4 +59,100 @@ body {
 
 .credit a {
   color: white;
+}
+
+.right-section {
+  background: #f9fafb;
+  flex: 1;
+}
+
+.intro {
+  padding: 40px 50px;
+  margin-top: 30px;
+  font-size: 20px;
+  font-weight: bold;
+  width: 70%;
+  line-height: 1.4;
+}
+
+.intro-last-line {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+form {
+  background: white;
+  padding: 22px 50px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+form h2 {
+  margin-bottom: 25px;
+  font-size: 24px;
+}
+
+.form-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.form-fields > div {
+  width: calc(50% - 18px);
+}
+
+form label {
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-bottom: 2px;
+  color: #444;
+}
+
+form input {
+  width: 80%;
+  padding: 5px;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  font-size: 15px;
+  outline: none;
+}
+
+form input:focus {
+  border-color: #52796f;
+  box-shadow: 0 0 4px rgba(82, 121, 111, 0.3);
+}
+
+/* Button */
+form button {
+  margin-top: 30px;
+  padding: 14px 50px;
+  background: #52796f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #354f52;
+}
+
+#content {
+  padding: 5px 50px;
+}
+
+/* Login link */
+#content > p {
+  padding: 25px 0px;
+  font-size: 15px;
+}
+
+#content > p a {
+  color: #52796f;
+  font-weight: bold;
+  text-decoration: none;
 }
